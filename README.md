@@ -4,6 +4,14 @@ A small Windows tray app that warms and dims your screen and reminds you to rest
 
 ![The Eyelull quick panel](docs/quick-panel.png)
 
+## Download
+
+**[Download Eyelull.exe](https://github.com/truelearnerarjun/Eyelull/releases/latest/download/Eyelull.exe)** and double-click it. There's nothing to install.
+
+Windows may show a SmartScreen warning because the app isn't code-signed. Choose **More info**, then **Run anyway**.
+
+## Using it
+
 Run `Eyelull.exe` and the settings window opens. Closing it leaves Eyelull running in the system tray
 (check the ^ overflow arrow). Left-click the icon for the quick panel, or right-click it for the menu.
 Opening the exe again brings settings back.
