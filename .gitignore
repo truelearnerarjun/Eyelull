@@ -1,0 +1,3 @@
+# Build output: run build.cmd to create it
+*.exe
+*.pdb
